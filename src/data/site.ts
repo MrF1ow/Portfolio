@@ -6,7 +6,7 @@ export const site = {
   url: "https://ethanflow.dev",
   links: {
     github: "https://github.com/MrF1ow",
-    x: "https://x.com/MrF1ow",
+    x: "https://x.com/ethanflow",
     linkedin: "https://www.linkedin.com/in/ethanflow/",
   },
   turnstile: {
